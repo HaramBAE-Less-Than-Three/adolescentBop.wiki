@@ -1,0 +1,2 @@
+
+Adolescent Bop is quite possibly the best thing to come out in recent years. Now you may be asking yourself "Gee what in heck is Adolescent Bop?". Well you ignorant swine, Adolescent Bop is a voice modulator that makes your very own voice sound like a choir of 11-13 year olds.
